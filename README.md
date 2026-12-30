@@ -1,6 +1,6 @@
 # Gerador de Script TL1 - OLT Nokia
 
-Aplicação desktop em Python/Tkinter para geração de scripts TL1 a partir das premissas da planilha de provisionamento de ONUs, com a aba **Alteração Wi-Fi** separada do **Provisionamento PPPoE**.
+Aplicação desktop em Python/Tkinter para geração de scripts TL1 a partir das premissas de provisionamento de ONUs, com a aba **Alteração Wi-Fi** separada do **Provisionamento PPPoE**.
 
 ## Como baixar o executável (.exe)
 
